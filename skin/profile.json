@@ -6,7 +6,7 @@
   "stats": [
     [
       "Repos",
-      18
+      19
     ],
     [
       "Stars",
@@ -24,19 +24,19 @@
   "languages": [
     {
       "name": "C++",
-      "pct": 0.4
+      "pct": 0.375
     },
     {
       "name": "Rust",
-      "pct": 0.3333333333333333
+      "pct": 0.375
     },
     {
       "name": "JavaScript",
-      "pct": 0.2
+      "pct": 0.1875
     },
     {
       "name": "Dart",
-      "pct": 0.06666666666666667
+      "pct": 0.0625
     }
   ]
 }
