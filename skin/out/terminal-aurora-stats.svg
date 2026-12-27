@@ -8,7 +8,7 @@
   <text x="40" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#e6fbff"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.000;1" dur="0.60s"/><tspan fill="#22d3ee">❯</tspan> skin stats --user DakaGoa</text>
   <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.333;1" dur="0.90s"/>
     <text x="40" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#8fb8c4">repos</text>
-    <text x="190" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#e6fbff">21</text></g>
+    <text x="190" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#e6fbff">22</text></g>
   <g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.412;1" dur="1.02s"/>
     <text x="40" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#8fb8c4">stars</text>
     <text x="190" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#e6fbff">0</text></g>
